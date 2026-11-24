@@ -356,7 +356,7 @@ END IF
 
 !---------------------------------------------------------------------
 ! Sec 50, item 245: CL_rocket 3D emissions
-item = get_emdiag_stash ('CL_rocket ')
+item = get_emdiag_stash ('Cl_rocket ')
 IF (sf(item, section)) THEN
   CALL copydiag_3d (stashwork (si(item,section,im_index):                      &
            si_last(item,section,im_index)),                                    &

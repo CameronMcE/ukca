@@ -361,7 +361,7 @@ CASE ('H2O       ')
     END IF
   END IF
 
-CASE ('CL_rocket ')
+CASE ('Cl_rocket ')
   IF (emdiags%l_em_cl_rkt) THEN
     emdiags%em_cl_rkt (:,:,:) = em_diags (:,:,:)
   ELSE
