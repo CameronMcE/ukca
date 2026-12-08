@@ -591,6 +591,9 @@ DO l = 1, num_em_flds       ! loop over emission fields
 
     CASE ('CH4_wetlnd')
       mapped_tracer =   'CH4       '
+    
+    CASE ('Cl_rocket')
+      mapped_tracer =   'Cl        '
 
     CASE DEFAULT
       mapped_tracer = emissions(l)%tracer_name
