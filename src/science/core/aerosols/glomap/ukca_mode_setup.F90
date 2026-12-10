@@ -2895,7 +2895,7 @@ glomap_variables_local%mode_choice=[1,1,1,1,1,1,1,1]
 glomap_variables_local%modesol=[1,1,1,1,0,0,0,0]
 
 ! Component switches (1=on, 0=off)
-glomap_variables_local%component_choice(1:ncp)=[1,1,1,1,1,0,0,0,0,1]
+glomap_variables_local%component_choice(1:ncp)=[1,1,1,1,0,0,0,0,0,1]
 ! * n.b. only have h2so4, bc, dust, oc, nacl, and mp cpts on for this setup *
 ! Components that are soluble
 glomap_variables_local%soluble_choice(1:ncp)=[1,0,0,1,0,0,1,1,1,0]
